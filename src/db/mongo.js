@@ -1,0 +1,7 @@
+const mongoose = require("mongoose");
+
+mongoose.connect("mongodb://mongo:27017/cacheDB")
+  .then(() => console.log("✅ MongoDB connected"))
+  .catch(err => console.error(err));
+
+module.exports = mongoose;
